@@ -147,6 +147,7 @@ Free online declarations submitted shortly before arrival. They are not visas.
 ## Phone & Internet
 
 - [Airalo](https://www.airalo.com/) - Travel eSIMs for 200+ countries and regions.
+- [NoIDeSim](https://www.noidesim.com/) - Travel eSIMs for 180+ countries without ID or account, paid with crypto or Telegram Stars.
 - [Check eSIM compatibility](https://www.gsma.com/solutions-and-impact/technologies/esim/) - GSMA overview of how eSIM works; confirm your phone supports it before buying.
 
 ## Language
